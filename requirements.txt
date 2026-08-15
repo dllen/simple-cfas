@@ -1,0 +1,29 @@
+# 数据采集和处理
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+pandas>=2.0.0
+numpy>=1.24.0
+lxml>=4.9.0
+
+# 数据可视化
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.15.0
+
+# 报告导出
+openpyxl>=3.1.0
+
+# 用户界面
+rich>=13.0.0
+
+# Web API 服务（vue-dupont 前端对接）
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+
+# 可选：真实行情/财报数据源（未安装时自动回退到内置模拟数据）
+# akshare>=1.12.0
+# yfinance>=0.2.40
+
+# 开发工具
+pytest>=7.4.0
+httpx>=0.27.0

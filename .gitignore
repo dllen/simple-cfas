@@ -1,0 +1,37 @@
+.DS_Store
+*.log
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+.venv/
+venv/
+env/
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+cache/
+logs/
+reports/
+charts/
+tmp_mpl_test.png
+vue-dupont/node_modules/
+vue-dupont/dist/
+vue-dupont/.vite/
+vue-dupont/.nyc_output/
+vue-dupont/coverage/
+vue-dupont/cypress/videos/
+vue-dupont/cypress/screenshots/
+.vscode/
+.idea/
+.trae/
+
+# LoopX 本地状态
+.loopx/
+.codex/
+
+# 临时产物
+tmp_*.pdf
+tmp_*.png
